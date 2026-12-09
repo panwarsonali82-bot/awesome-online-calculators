@@ -12,6 +12,7 @@ A curated list of the best free online calculators for math, finance, health, fi
 - [EMI Calculator](https://smartcalculatortool.com/emi-calculator/) — Calculate equated monthly instalments
 - [Mortgage Calculator](https://smartcalculatortool.com/mortgage-calculator/) — Plan home loan repayments
 - [Investment Calculator](https://smartcalculatortool.com/investment-calculator/) — Calculate investment returns
+- [Seller Tool Shed Profit Margin Calculator](https://sellertoolshed.com/profit-margin-calculator/) — Calculate gross profit, margin and markup from the item cost and selling price.
 
 ##  Health & Fitness
 - [BMI Calculator](https://smartcalculatortool.com/my-bmi-calculator/) — Calculate Body Mass Index
