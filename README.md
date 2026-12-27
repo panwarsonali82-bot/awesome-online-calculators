@@ -16,6 +16,7 @@ A curated list of the best free online calculators for math, finance, health, fi
 ##  Health & Fitness
 - [BMI Calculator](https://smartcalculatortool.com/my-bmi-calculator/) — Calculate Body Mass Index
 - [Calorie Calculator](https://smartcalculatortool.com/calorie-calculator/) — Daily calorie needs
+- [HYROX Training Plan Generator](https://hyrox-training-plan-sepia.vercel.app/) — Free 4/8/12-week HYROX plan by level and training days, with a finish-time estimate from a recent 5 km time; no sign-up
 
 ##  Math Calculators
 - [Percentage Calculator](https://smartcalculatortool.com/percentage-calculator/) — Percentages, increases, decreases
